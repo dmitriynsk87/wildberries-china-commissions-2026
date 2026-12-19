@@ -1,0 +1,6 @@
+﻿profile_id,warehouse_name,days,rate_cny_includes_ru_last_mile,max_weight_kg,max_side_cm,max_sum_sides_cm,batteries,liquids
+wb_std_cn,WB Standard 标准仓（深圳/广州/义乌/上海等61仓）,15-30,0.1-0.3 kg: 58/kg + 2/order; 0.4-25 kg: 43/kg + 8/order,25,120,200,Yes (<100Wh),Yes
+wb_plus_border,WB Plus 边境仓（黑河/珲春/东宁等6仓）,6-10,48/kg + 9/order,25,120,200,Yes (<100Wh),Yes
+wb_plus_chengdu,WB Plus 成都空运仓（50239292）,8,48/kg + 30/order,25,120,200,Yes (<100Wh),Yes
+wb_exp_hk,WB Express 香港空运仓,10,89/kg + 17/order,25,60,90,Yes (<=100Wh),No
+wb_exp_dongguan,WB Express 东莞普货空运仓（357322）,10,122/kg + 19/order,20,100,200,No,No

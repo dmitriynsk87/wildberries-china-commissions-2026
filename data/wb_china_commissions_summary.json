@@ -1,0 +1,875 @@
+{
+  "updated_at": "2026-11-28",
+  "logistics_effective": "2026-11-11",
+  "total_categories": 96,
+  "total_subcategories": 7424,
+  "calculator_url": "https://elaro.site/calculator",
+  "directory_url": "https://elaro.site/wb-commissions",
+  "guides_url": "https://elaro.site/guides",
+  "categories": [
+    {
+      "id": "wb_01",
+      "nameZh": "汽车配件及附加设备",
+      "nameRu": "Автоаксессуары и дополнительное оборудование",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 249
+    },
+    {
+      "id": "wb_02",
+      "nameZh": "汽车零部件",
+      "nameRu": "Автозапчасти",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 410
+    },
+    {
+      "id": "wb_03",
+      "nameZh": "汽车整车",
+      "nameRu": "Автомобили",
+      "minPct": 11.5,
+      "medianPct": 11.5,
+      "maxPct": 11.5,
+      "count": 3
+    },
+    {
+      "id": "wb_04",
+      "nameZh": "汽车养护与清洁用品",
+      "nameRu": "Автохимия и автокосметика",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 60
+    },
+    {
+      "id": "wb_05",
+      "nameZh": "汽车电子",
+      "nameRu": "Автоэлектроника",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 24
+    },
+    {
+      "id": "wb_06",
+      "nameZh": "车辆蓄电池",
+      "nameRu": "Аккумуляторы для ТС",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 3
+    },
+    {
+      "id": "wb_07",
+      "nameZh": "时尚配饰",
+      "nameRu": "Аксессуары",
+      "minPct": 19,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 111
+    },
+    {
+      "id": "wb_08",
+      "nameZh": "发饰",
+      "nameRu": "Аксессуары для волос",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 28
+    },
+    {
+      "id": "wb_09",
+      "nameZh": "婴幼儿配饰",
+      "nameRu": "Аксессуары для малышей",
+      "minPct": 19,
+      "medianPct": 19,
+      "maxPct": 19,
+      "count": 17
+    },
+    {
+      "id": "wb_10",
+      "nameZh": "鞋类配件",
+      "nameRu": "Аксессуары для обуви",
+      "minPct": 17.5,
+      "medianPct": 17.5,
+      "maxPct": 17.5,
+      "count": 47
+    },
+    {
+      "id": "wb_11",
+      "nameZh": "电子产品配件",
+      "nameRu": "Аксессуары для электроники",
+      "minPct": 17,
+      "medianPct": 20,
+      "maxPct": 25,
+      "count": 224
+    },
+    {
+      "id": "wb_12",
+      "nameZh": "酒类产品",
+      "nameRu": "Алкогольная продукция",
+      "minPct": 17,
+      "medianPct": 21,
+      "maxPct": 21,
+      "count": 28
+    },
+    {
+      "id": "wb_13",
+      "nameZh": "内衣",
+      "nameRu": "Белье",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 51
+    },
+    {
+      "id": "wb_14",
+      "nameZh": "婴幼儿内衣",
+      "nameRu": "Белье для малышей",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 25
+    },
+    {
+      "id": "wb_15",
+      "nameZh": "时尚饰品",
+      "nameRu": "Бижутерия",
+      "minPct": 17,
+      "medianPct": 17,
+      "maxPct": 22,
+      "count": 26
+    },
+    {
+      "id": "wb_16",
+      "nameZh": "家用电器",
+      "nameRu": "Бытовая техника",
+      "minPct": 18,
+      "medianPct": 18,
+      "maxPct": 22,
+      "count": 58
+    },
+    {
+      "id": "wb_17",
+      "nameZh": "家居清洁日化",
+      "nameRu": "Бытовая химия",
+      "minPct": 23,
+      "medianPct": 23,
+      "maxPct": 23,
+      "count": 51
+    },
+    {
+      "id": "wb_18",
+      "nameZh": "宠物医药",
+      "nameRu": "Ветаптека",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 20
+    },
+    {
+      "id": "wb_19",
+      "nameZh": "官翻/翻新商品",
+      "nameRu": "Восстановленные",
+      "minPct": 21,
+      "medianPct": 21,
+      "maxPct": 21,
+      "count": 2
+    },
+    {
+      "id": "wb_20",
+      "nameZh": "园艺用品",
+      "nameRu": "Все для садоводства",
+      "minPct": 25,
+      "medianPct": 25,
+      "maxPct": 26,
+      "count": 101
+    },
+    {
+      "id": "wb_21",
+      "nameZh": "帽子与头饰",
+      "nameRu": "Головные уборы",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 17
+    },
+    {
+      "id": "wb_22",
+      "nameZh": "即食食品",
+      "nameRu": "Готовая еда",
+      "minPct": 21,
+      "medianPct": 21,
+      "maxPct": 26,
+      "count": 17
+    },
+    {
+      "id": "wb_23",
+      "nameZh": "家居装饰",
+      "nameRu": "Декор интерьера",
+      "minPct": 25,
+      "medianPct": 25,
+      "maxPct": 25,
+      "count": 81
+    },
+    {
+      "id": "wb_24",
+      "nameZh": "婴幼儿食品",
+      "nameRu": "Детское питание",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 25
+    },
+    {
+      "id": "wb_25",
+      "nameZh": "节日派对用品",
+      "nameRu": "Для праздника",
+      "minPct": 23,
+      "medianPct": 26,
+      "maxPct": 26,
+      "count": 76
+    },
+    {
+      "id": "wb_26",
+      "nameZh": "健康护理",
+      "nameRu": "Здоровье",
+      "minPct": 21,
+      "medianPct": 25,
+      "maxPct": 25,
+      "count": 305
+    },
+    {
+      "id": "wb_27",
+      "nameZh": "游戏主机与游戏",
+      "nameRu": "Игровые консоли и игры",
+      "minPct": 17,
+      "medianPct": 19,
+      "maxPct": 20,
+      "count": 12
+    },
+    {
+      "id": "wb_28",
+      "nameZh": "玩具",
+      "nameRu": "Игрушки",
+      "minPct": 24,
+      "medianPct": 24,
+      "maxPct": 24,
+      "count": 115
+    },
+    {
+      "id": "wb_29",
+      "nameZh": "投资贵金属",
+      "nameRu": "Инвестиционные драгоценные металлы",
+      "minPct": 26,
+      "medianPct": 26,
+      "maxPct": 26,
+      "count": 2
+    },
+    {
+      "id": "wb_30",
+      "nameZh": "办公文具",
+      "nameRu": "Канцелярские товары",
+      "minPct": 20,
+      "medianPct": 24,
+      "maxPct": 24,
+      "count": 167
+    },
+    {
+      "id": "wb_31",
+      "nameZh": "暖通与环境电器",
+      "nameRu": "Климатическая техника",
+      "minPct": 17,
+      "medianPct": 18,
+      "maxPct": 26,
+      "count": 29
+    },
+    {
+      "id": "wb_32",
+      "nameZh": "图书与音像",
+      "nameRu": "Книжная продукция и диски",
+      "minPct": 21,
+      "medianPct": 21,
+      "maxPct": 21,
+      "count": 34
+    },
+    {
+      "id": "wb_33",
+      "nameZh": "美妆个护",
+      "nameRu": "Красота",
+      "minPct": 25,
+      "medianPct": 25,
+      "maxPct": 25,
+      "count": 316
+    },
+    {
+      "id": "wb_34",
+      "nameZh": "大家电",
+      "nameRu": "Крупная бытовая техника",
+      "minPct": 17,
+      "medianPct": 17,
+      "maxPct": 17,
+      "count": 16
+    },
+    {
+      "id": "wb_35",
+      "nameZh": "彩票",
+      "nameRu": "Лотереи",
+      "minPct": 10,
+      "medianPct": 10,
+      "maxPct": 10,
+      "count": 2
+    },
+    {
+      "id": "wb_36",
+      "nameZh": "机油与车用油液",
+      "nameRu": "Масла и технические жидкости",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 12
+    },
+    {
+      "id": "wb_37",
+      "nameZh": "寝具与卧室家具",
+      "nameRu": "Мебель для сна",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 14
+    },
+    {
+      "id": "wb_38",
+      "nameZh": "板式与储物家具",
+      "nameRu": "Мебель корпусная и мебель для хранения",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 44
+    },
+    {
+      "id": "wb_39",
+      "nameZh": "小型家具",
+      "nameRu": "Мебель малых форм",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 25
+    },
+    {
+      "id": "wb_40",
+      "nameZh": "软体家具",
+      "nameRu": "Мебель мягкая",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 21
+    },
+    {
+      "id": "wb_41",
+      "nameZh": "定制家具",
+      "nameRu": "Мебель на заказ",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 26,
+      "count": 5
+    },
+    {
+      "id": "wb_42",
+      "nameZh": "办公家具与商用设备",
+      "nameRu": "Мебель офисная и торговое оборудование",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 23,
+      "count": 80
+    },
+    {
+      "id": "wb_43",
+      "nameZh": "户外与庭院家具",
+      "nameRu": "Мебель садовая",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 19
+    },
+    {
+      "id": "wb_44",
+      "nameZh": "摩托车用品及配件",
+      "nameRu": "Мототовары",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 86
+    },
+    {
+      "id": "wb_45",
+      "nameZh": "房产",
+      "nameRu": "Недвижимость",
+      "minPct": 12.5,
+      "medianPct": 12.5,
+      "maxPct": 12.5,
+      "count": 2
+    },
+    {
+      "id": "wb_46",
+      "nameZh": "笔记本与电脑",
+      "nameRu": "Ноутбуки и компьютеры",
+      "minPct": 15,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 32
+    },
+    {
+      "id": "wb_47",
+      "nameZh": "鞋靴",
+      "nameRu": "Обувь",
+      "minPct": 17,
+      "medianPct": 17,
+      "maxPct": 17,
+      "count": 29
+    },
+    {
+      "id": "wb_48",
+      "nameZh": "服装",
+      "nameRu": "Одежда",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 67
+    },
+    {
+      "id": "wb_49",
+      "nameZh": "婴幼儿服装",
+      "nameRu": "Одежда для малышей",
+      "minPct": 21,
+      "medianPct": 21,
+      "maxPct": 21,
+      "count": 73
+    },
+    {
+      "id": "wb_50",
+      "nameZh": "办公设备",
+      "nameRu": "Оргтехника",
+      "minPct": 21,
+      "medianPct": 21,
+      "maxPct": 21,
+      "count": 22
+    },
+    {
+      "id": "wb_51",
+      "nameZh": "灯具照明",
+      "nameRu": "Освещение",
+      "minPct": 24,
+      "medianPct": 24,
+      "maxPct": 24,
+      "count": 11
+    },
+    {
+      "id": "wb_52",
+      "nameZh": "装修饰面材料",
+      "nameRu": "Отделочные материалы",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 129
+    },
+    {
+      "id": "wb_53",
+      "nameZh": "电脑外设与配件",
+      "nameRu": "Периферия и аксессуары",
+      "minPct": 18,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 17
+    },
+    {
+      "id": "wb_54",
+      "nameZh": "餐具与厨具",
+      "nameRu": "Посуда и инвентарь",
+      "minPct": 21,
+      "medianPct": 26,
+      "maxPct": 26,
+      "count": 285
+    },
+    {
+      "id": "wb_55",
+      "nameZh": "食品饮料",
+      "nameRu": "Продукты",
+      "minPct": 21,
+      "medianPct": 21,
+      "maxPct": 24,
+      "count": 414
+    },
+    {
+      "id": "wb_56",
+      "nameZh": "专业乐器",
+      "nameRu": "Профессиональные музыкальные инструменты",
+      "minPct": 21,
+      "medianPct": 21,
+      "maxPct": 21,
+      "count": 101
+    },
+    {
+      "id": "wb_57",
+      "nameZh": "宗教与玄学用品",
+      "nameRu": "Религия и эзотерика",
+      "minPct": 23,
+      "medianPct": 25,
+      "maxPct": 26,
+      "count": 22
+    },
+    {
+      "id": "wb_58",
+      "nameZh": "手工DIY材料",
+      "nameRu": "Рукоделие",
+      "minPct": 23,
+      "medianPct": 23,
+      "maxPct": 23,
+      "count": 128
+    },
+    {
+      "id": "wb_59",
+      "nameZh": "手动工具与耗材",
+      "nameRu": "Ручной инструмент и оснастка",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 23,
+      "count": 224
+    },
+    {
+      "id": "wb_60",
+      "nameZh": "园林机械",
+      "nameRu": "Садовая техника",
+      "minPct": 17,
+      "medianPct": 23,
+      "maxPct": 23,
+      "count": 43
+    },
+    {
+      "id": "wb_61",
+      "nameZh": "园艺工具与灌溉",
+      "nameRu": "Садовые инструменты и полив",
+      "minPct": 17,
+      "medianPct": 20,
+      "maxPct": 25,
+      "count": 85
+    },
+    {
+      "id": "wb_62",
+      "nameZh": "卫浴洁具",
+      "nameRu": "Сантехника",
+      "minPct": 18,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 136
+    },
+    {
+      "id": "wb_63",
+      "nameZh": "服务类目",
+      "nameRu": "Сервисные услуги",
+      "minPct": 26,
+      "medianPct": 26,
+      "maxPct": 26,
+      "count": 2
+    },
+    {
+      "id": "wb_64",
+      "nameZh": "Wildberries礼品卡",
+      "nameRu": "Сертификаты Wildberries",
+      "minPct": 26,
+      "medianPct": 26,
+      "maxPct": 26,
+      "count": 2
+    },
+    {
+      "id": "wb_65",
+      "nameZh": "网络设备",
+      "nameRu": "Сетевое оборудование",
+      "minPct": 19.5,
+      "medianPct": 19.5,
+      "maxPct": 19.5,
+      "count": 14
+    },
+    {
+      "id": "wb_66",
+      "nameZh": "智能手机与数码设备",
+      "nameRu": "Смартфоны и гаджеты",
+      "minPct": 15,
+      "medianPct": 18,
+      "maxPct": 22,
+      "count": 10
+    },
+    {
+      "id": "wb_67",
+      "nameZh": "劳保服装与防护用品",
+      "nameRu": "Спецодежда и СИЗы",
+      "minPct": 19,
+      "medianPct": 23,
+      "maxPct": 25,
+      "count": 67
+    },
+    {
+      "id": "wb_68",
+      "nameZh": "运动鞋",
+      "nameRu": "Спортивная обувь",
+      "minPct": 17,
+      "medianPct": 17,
+      "maxPct": 17,
+      "count": 26
+    },
+    {
+      "id": "wb_69",
+      "nameZh": "运动服装",
+      "nameRu": "Спортивная одежда",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 68
+    },
+    {
+      "id": "wb_70",
+      "nameZh": "运动营养与护理",
+      "nameRu": "Спортивное питание и косметика",
+      "minPct": 23,
+      "medianPct": 23,
+      "maxPct": 23,
+      "count": 26
+    },
+    {
+      "id": "wb_71",
+      "nameZh": "运动配件",
+      "nameRu": "Спортивные аксессуары",
+      "minPct": 25,
+      "medianPct": 25,
+      "maxPct": 25,
+      "count": 178
+    },
+    {
+      "id": "wb_72",
+      "nameZh": "运动器材与用品",
+      "nameRu": "Спортивный товар",
+      "minPct": 19,
+      "medianPct": 25,
+      "maxPct": 25,
+      "count": 544
+    },
+    {
+      "id": "wb_73",
+      "nameZh": "保险服务",
+      "nameRu": "Страхование",
+      "minPct": 21,
+      "medianPct": 21,
+      "maxPct": 21,
+      "count": 6
+    },
+    {
+      "id": "wb_74",
+      "nameZh": "建筑材料",
+      "nameRu": "Строительные материалы",
+      "minPct": 19,
+      "medianPct": 21,
+      "maxPct": 21,
+      "count": 172
+    },
+    {
+      "id": "wb_75",
+      "nameZh": "家纺布艺",
+      "nameRu": "Текстиль для дома",
+      "minPct": 22,
+      "medianPct": 25,
+      "maxPct": 25,
+      "count": 48
+    },
+    {
+      "id": "wb_76",
+      "nameZh": "电视与影音设备",
+      "nameRu": "Телевизоры и аудиотехника",
+      "minPct": 17,
+      "medianPct": 22,
+      "maxPct": 22,
+      "count": 36
+    },
+    {
+      "id": "wb_77",
+      "nameZh": "美容与健康小家电",
+      "nameRu": "Техника для красоты и здоровья",
+      "minPct": 18,
+      "medianPct": 18,
+      "maxPct": 26,
+      "count": 44
+    },
+    {
+      "id": "wb_78",
+      "nameZh": "厨房电器",
+      "nameRu": "Техника для кухни",
+      "minPct": 18,
+      "medianPct": 18,
+      "maxPct": 18,
+      "count": 87
+    },
+    {
+      "id": "wb_79",
+      "nameZh": "成人用品",
+      "nameRu": "Товары для взрослых",
+      "minPct": 25,
+      "medianPct": 25,
+      "maxPct": 25,
+      "count": 126
+    },
+    {
+      "id": "wb_80",
+      "nameZh": "宠物用品",
+      "nameRu": "Товары для животных",
+      "minPct": 19,
+      "medianPct": 19,
+      "maxPct": 19,
+      "count": 287
+    },
+    {
+      "id": "wb_81",
+      "nameZh": "烟具用品",
+      "nameRu": "Товары для курения",
+      "minPct": 22,
+      "medianPct": 22,
+      "maxPct": 22,
+      "count": 43
+    },
+    {
+      "id": "wb_82",
+      "nameZh": "母婴用品",
+      "nameRu": "Товары для малышей",
+      "minPct": 22,
+      "medianPct": 22,
+      "maxPct": 25,
+      "count": 146
+    },
+    {
+      "id": "wb_83",
+      "nameZh": "户外休闲与露营",
+      "nameRu": "Товары для отдыха и кемпинга",
+      "minPct": 18,
+      "medianPct": 25,
+      "maxPct": 25,
+      "count": 121
+    },
+    {
+      "id": "wb_84",
+      "nameZh": "交通工具",
+      "nameRu": "Транспортные средства",
+      "minPct": 18,
+      "medianPct": 18,
+      "maxPct": 18,
+      "count": 21
+    },
+    {
+      "id": "wb_85",
+      "nameZh": "智能家居与安防",
+      "nameRu": "Умный дом и безопасность",
+      "minPct": 18,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 30
+    },
+    {
+      "id": "wb_86",
+      "nameZh": "医药保健",
+      "nameRu": "Фарма",
+      "minPct": 22,
+      "medianPct": 22,
+      "maxPct": 22,
+      "count": 25
+    },
+    {
+      "id": "wb_87",
+      "nameZh": "摄影与摄像器材",
+      "nameRu": "Фото и Видеотехника",
+      "minPct": 18,
+      "medianPct": 20,
+      "maxPct": 22,
+      "count": 50
+    },
+    {
+      "id": "wb_88",
+      "nameZh": "日用百货",
+      "nameRu": "Хозяйственные товары",
+      "minPct": 23,
+      "medianPct": 23,
+      "maxPct": 23,
+      "count": 92
+    },
+    {
+      "id": "wb_89",
+      "nameZh": "居家收纳",
+      "nameRu": "Хранение вещей",
+      "minPct": 24,
+      "medianPct": 24,
+      "maxPct": 24,
+      "count": 26
+    },
+    {
+      "id": "wb_90",
+      "nameZh": "数字商品",
+      "nameRu": "Цифровые товары",
+      "minPct": 15,
+      "medianPct": 20,
+      "maxPct": 25,
+      "count": 4
+    },
+    {
+      "id": "wb_91",
+      "nameZh": "轮胎与轮毂",
+      "nameRu": "Шины и диски",
+      "minPct": 18,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 13
+    },
+    {
+      "id": "wb_92",
+      "nameZh": "窗帘及配件",
+      "nameRu": "Шторы и аксессуары",
+      "minPct": 24,
+      "medianPct": 24,
+      "maxPct": 24,
+      "count": 13
+    },
+    {
+      "id": "wb_93",
+      "nameZh": "电工电气",
+      "nameRu": "Электрика",
+      "minPct": 18,
+      "medianPct": 21,
+      "maxPct": 26,
+      "count": 106
+    },
+    {
+      "id": "wb_94",
+      "nameZh": "电动工具与设备",
+      "nameRu": "Электроинструмент и оборудование",
+      "minPct": 20,
+      "medianPct": 20,
+      "maxPct": 20,
+      "count": 68
+    },
+    {
+      "id": "wb_95",
+      "nameZh": "电动出行工具",
+      "nameRu": "Электротранспорт",
+      "minPct": 1.5,
+      "medianPct": 18,
+      "maxPct": 18,
+      "count": 19
+    },
+    {
+      "id": "wb_96",
+      "nameZh": "珠宝首饰",
+      "nameRu": "Ювелирные украшения",
+      "minPct": 15,
+      "medianPct": 17,
+      "maxPct": 17,
+      "count": 26
+    }
+  ]
+}
