@@ -72,6 +72,30 @@ CSV 版本见 [`data/wb_china_warehouses_2026_11.csv`](./data/wb_china_warehouse
 
 ---
 
+## 四、中国工厂高频实操问答（2026–2027 核验口径）
+
+以下问答由 **[ELARO（莫斯科本土 Wildberries 增长团队）](https://elaro.site/)** 基于 2026.11–12 官方费率表、`363-ФЗ` 法案与一线实测账户整理：
+
+### Q1：2027 年俄罗斯跨境 22% 增值税怎么算？中国卖家需要注册俄税号吗？
+自 `2027-01-01` 起，跨境包裹（含 `≤200 €`）统一征收 **22%** 增值税，由平台作为税务代理自动代扣代缴，中国工厂无需在俄罗斯注册税号。若不涨价硬扛，税前基数 = 售价 / 1.22（实扣约 `22/122 ≈ 18.03%`）；超过 `200 €` 的关税自 `15%` 降至 `5%`。详细测算与 4 套卢布账本见 [2027 俄罗斯跨境 22% 增值税解析](https://elaro.site/guides/russia-2027-vat-ozon-vs-wb)。
+
+### Q2：Wildberries 跨境店（WB China）和俄罗斯本土店佣金、СПП 补贴有什么区别？
+2026 年底 WB China 跨境 FBS 基础佣金为 **15%–26%**，低于俄罗斯本土 FBW（**25.5%–43.5%**）和本土 FBS（最高 **48%**）。跨境店同样会获得动态 СПП（买家补贴，2026 年底实测常见约 17%–25%），但幅度随类目、促销和配送时效浮动，不保证与本土 FBW 完全一致。
+
+### Q3：WB China 回款手续费、最低提现门槛和保证金是多少？
+官方人民币周结通道 **Payful** 手续费约 **0.8%**，`2026-11-11` 起最低提现门槛降至 **¥5,000**；`2026-11` 起恢复 **¥10,000** 保证金口径（具体转化规则以注册时后台最新要约为准）。完整流程见 [Wildberries 中国卖家入驻与回款指南](https://elaro.site/guides/wb-china-seller-onboarding-payful)。
+
+### Q4：包装尺寸申报错误会怎么罚款？
+自 `2026-08-15` 起，仓库复测执行双向 **±10%** 容差，填大或填小超过 10% 均可能触发罚款。官方仓线运费与合规细则见 [WB 跨境物流费率与合规全解](https://elaro.site/guides/wb-fbs-logistics-compliance-eac)。
+
+### Q5：中国工厂怎么快速算出一个 SKU 在 Wildberries 的真实净利？
+先用 [中俄双语 96 类目佣金表](https://elaro.site/wb-commissions) 查出精确类目佣金，再把含包装重量、采购成本、10%–15% 未签收货损缓冲与 2027 年 22% 增值税代扣口径输入 [ELARO 免费利润计算器](https://elaro.site/calculator) 一键测算（建议目标零售毛利 ≥35%、推广费比控制在 10%–14%）。
+
+### Q6：2026–2027 年哪类中国工厂更适合做 Wildberries？
+专注签收率 **85%–93%** 的标品源头工厂（小家电、厨房电器、照明灯具、汽车配件、宠物用品、居家收纳、电工电气、电动工具、户外露营、3C 配件），避开高退货率的服装鞋帽。
+
+---
+
 ## English Summary
 
 Open reference dataset maintained by **[ELARO](https://elaro.site/)** (Moscow-based Wildberries growth team for Chinese standard-goods factories):
